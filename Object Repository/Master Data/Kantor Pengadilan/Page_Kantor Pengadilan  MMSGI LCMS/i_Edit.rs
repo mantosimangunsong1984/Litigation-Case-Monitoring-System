@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Edit</name>
+   <tag></tag>
+   <elementGuidId>d89e4090-e85f-4534-b6c9-c96e632f045e</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-pencil.me-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='pengadilanTable']/tbody/tr/td[4]/div/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;BDG PN Bandung Bandung 󰏫 Edit 󰆴&quot;i] >> internal:role=button >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>8552c325-d341-41d3-b760-df71961921d3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-pencil me-1</value>
+      <webElementGuid>45ac46f6-206c-4f49-9f0d-d43d9dfc7e14</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;pengadilanTable&quot;)/tbody[1]/tr[1]/td[@class=&quot;text-center&quot;]/div[@class=&quot;d-flex gap-1 justify-content-center&quot;]/button[@class=&quot;btn btn-outline-secondary btn-sm waves-effect&quot;]/i[@class=&quot;mdi mdi-pencil me-1&quot;]</value>
+      <webElementGuid>d4ca5fc6-cecb-4d93-9195-e85fca3be98e</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='pengadilanTable']/tbody/tr/td[4]/div/button/i</value>
+      <webElementGuid>1d808e7f-f068-41bd-be92-49e6e00e24c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[4]/div/button/i</value>
+      <webElementGuid>cc237601-1010-4a7b-9524-a16ae0d8e011</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

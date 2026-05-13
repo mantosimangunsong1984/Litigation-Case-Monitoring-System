@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Edit</name>
+   <tag></tag>
+   <elementGuidId>e5135584-4ec5-4ae1-9b55-0797f9f6127a</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-pencil.me-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='tipeTable']/tbody/tr/td[4]/div/button/i</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰏫 Edit&quot;i] >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>af9b4bbd-49ba-42d6-8b85-aa919de59d13</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-pencil me-1</value>
+      <webElementGuid>8d5ada88-7420-4121-a812-199f3533ee28</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;tipeTable&quot;)/tbody[1]/tr[1]/td[@class=&quot;text-center&quot;]/div[@class=&quot;d-flex gap-1 justify-content-center&quot;]/button[@class=&quot;btn btn-outline-secondary btn-sm waves-effect&quot;]/i[@class=&quot;mdi mdi-pencil me-1&quot;]</value>
+      <webElementGuid>ae23fec1-871f-47f8-8c3f-812f0619c978</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='tipeTable']/tbody/tr/td[4]/div/button/i</value>
+      <webElementGuid>9ccd3f3a-320e-4dc1-87f4-a66390dc1738</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[4]/div/button/i</value>
+      <webElementGuid>12226a4e-ed69-4426-ab04-0f6bb86bfae1</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

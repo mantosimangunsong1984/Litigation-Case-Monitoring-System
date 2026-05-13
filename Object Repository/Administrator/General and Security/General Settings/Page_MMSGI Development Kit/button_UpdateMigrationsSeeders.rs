@@ -1,0 +1,138 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>button_UpdateMigrationsSeeders</name>
+   <tag></tag>
+   <elementGuidId>01df9387-4c3e-4429-b1c1-7c4013258290</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//button[@onclick=&quot;runUpdate('database')&quot;]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value></value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰳿 Update Migrations &amp; Seeders&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>button</value>
+      <webElementGuid>32840906-4441-4cb9-8254-aee38aa96016</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn btn-outline-secondary btn-sm update-btn waves-effect</value>
+      <webElementGuid>c52d2335-7e3e-4b39-a692-731493dfe0dd</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>onclick</name>
+      <type>Main</type>
+      <value>runUpdate('database')</value>
+      <webElementGuid>776cacaf-e1dc-44b4-bd26-085c2f6cb9d4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Update Migrations &amp; Seeders</value>
+      <webElementGuid>a9947283-09ba-4260-87ec-c9bd2f441a3f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;update-card-body&quot;)/div[@class=&quot;d-flex flex-wrap gap-2 mb-2&quot;]/button[@class=&quot;btn btn-outline-secondary btn-sm update-btn waves-effect&quot;]</value>
+      <webElementGuid>6cf3e966-4394-45b9-96b6-1b24d373e048</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//button[@onclick=&quot;runUpdate('database')&quot;]</value>
+      <webElementGuid>553a322e-a488-4112-8fee-3480398b18c3</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='update-card-body']/div/button[3]</value>
+      <webElementGuid>0619a3e7-b016-4c7f-a670-52a422376158</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update Routes'])[1]/following::button[1]</value>
+      <webElementGuid>ca3a9c0b-3253-40b8-9134-d2c77579bf6d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update App Files'])[1]/following::button[2]</value>
+      <webElementGuid>dd264d2a-f660-4e99-b9d8-834e1adff331</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update Resources'])[1]/preceding::button[1]</value>
+      <webElementGuid>485d0336-98de-461d-a06c-45ee9acb5fa6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Update Public Assets'])[1]/preceding::button[2]</value>
+      <webElementGuid>0eefd214-40d5-4286-8550-a50b0206258a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Update Migrations &amp; Seeders']/parent::*</value>
+      <webElementGuid>84ce412e-2886-439f-aaab-bd32d7b6ff6a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]</value>
+      <webElementGuid>01f04dca-673d-462e-91d3-2361eb4a7e87</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//button[(text() = 'Update Migrations &amp; Seeders' or . = 'Update Migrations &amp; Seeders')]</value>
+      <webElementGuid>a01eca2f-3569-4067-bdc2-8532d5f13ed9</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

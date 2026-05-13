@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>View Page Daftar Perkara From Dashboard</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>ea5bb002-af51-45bf-a2ba-cab7c4f3680c</testCaseGuid>
+</TestCaseEntity>

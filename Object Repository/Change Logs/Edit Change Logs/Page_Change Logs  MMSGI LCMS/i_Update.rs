@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Update</name>
+   <tag></tag>
+   <elementGuidId>4057ad16-c7ae-4907-b26f-de46b4d087fd</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//form[@id='editForm']/div/div[3]/button[2]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-content-save-edit-outline.me-1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;󰳼 Update&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>b25319c2-00cc-4a37-b864-e51cc40fc9bb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-content-save-edit-outline me-1</value>
+      <webElementGuid>14393412-fff8-44cd-8790-b0b8c0106dba</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;editForm&quot;)/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-footer border-0 px-4 pb-4 pt-0&quot;]/button[@class=&quot;btn btn-warning text-dark rounded-pill px-4 waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-content-save-edit-outline me-1&quot;]</value>
+      <webElementGuid>40d06e0a-a07f-4e1d-bdb6-34923df23740</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//form[@id='editForm']/div/div[3]/button[2]/i</value>
+      <webElementGuid>2ff87ec0-05a6-4ec4-ac9c-fa8e676d8c46</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[4]/div/form/div/div[3]/button[2]/i</value>
+      <webElementGuid>163dcbc3-76df-43e5-871f-7081de5ebe8a</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

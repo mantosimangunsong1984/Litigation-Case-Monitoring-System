@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Manto</name>
+   <tag></tag>
+   <elementGuidId>4c7b6130-e765-4b93-a9c2-6b41e4618143</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div/div/nav/div[2]/li[3]/a/div/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>span.fw-semibold.d-block.lh-1</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;Profile Manto Superadmin&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>8fb40059-4708-4169-8ea6-5a583098131d</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fw-semibold d-block lh-1</value>
+      <webElementGuid>4ab37f20-30e8-4251-a718-2db95427c383</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Manto</value>
+      <webElementGuid>c05a8b10-40ec-4cfc-9c9a-197cf5f37cf3</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;header&quot;]/div[@class=&quot;header-content&quot;]/nav[@class=&quot;navbar navbar-expand align-items-center justify-content-between&quot;]/div[@class=&quot;navbar-nav header-right d-flex align-items-center&quot;]/li[@class=&quot;nav-item dropdown header-profile&quot;]/a[@class=&quot;nav-link d-flex align-items-center&quot;]/div[@class=&quot;d-none d-md-block&quot;]/span[@class=&quot;fw-semibold d-block lh-1&quot;]</value>
+      <webElementGuid>6b70a859-e721-4a05-95a9-2818b7ade9da</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div/div/nav/div[2]/li[3]/a/div/span</value>
+      <webElementGuid>4d88703e-b337-4716-b8fe-32a42a21e60a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Open Calendar'])[1]/following::span[1]</value>
+      <webElementGuid>dc2f720b-df90-4448-bbda-2d3c1fff8338</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Belum ada event hari ini.'])[1]/following::span[1]</value>
+      <webElementGuid>c9dcfe27-2506-4659-82ef-48fc4d29e77b</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Superadmin'])[1]/preceding::span[1]</value>
+      <webElementGuid>2f60dad3-8547-4e1c-999e-c6a68cd3ee4c</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='Manto']/parent::*</value>
+      <webElementGuid>151903fa-c8f4-41ce-81af-edd300210879</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//a/div/span</value>
+      <webElementGuid>a12a1982-0a8e-44f7-83cd-b7ff8f2e6e1d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Manto' or . = 'Manto')]</value>
+      <webElementGuid>5616b4af-2897-4374-8e9f-e1bfd15df2ca</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

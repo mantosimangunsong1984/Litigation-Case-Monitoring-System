@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Clone Role Permission</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>5f3fc85c-72c5-4fb4-8ec9-d35ecfe41ed5</testCaseGuid>
+</TestCaseEntity>

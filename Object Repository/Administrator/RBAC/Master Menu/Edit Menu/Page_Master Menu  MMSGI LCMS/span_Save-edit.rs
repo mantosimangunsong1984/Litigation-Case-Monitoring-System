@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Save-edit</name>
+   <tag></tag>
+   <elementGuidId>1a420fcf-41aa-4f1c-9b5f-6019df21caab</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='editMenuModal-1']/div/form/div[3]/button/span[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#editMenuModal-1 > div.modal-dialog.modal-lg.modal-dialog-centered > form.modal-content > div.modal-footer > button.btn.btn-primary.save-btn.waves-effect.waves-light > span.btn-text</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=button[name=&quot;Save&quot;s]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>6124a7e6-5fd6-4a3f-9d2e-7a5cb2b13ffe</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>btn-text</value>
+      <webElementGuid>b0fc1e37-bfad-4a1e-aeb8-2caa768e3d75</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>Save</value>
+      <webElementGuid>90dd815a-443c-4ffe-92c0-f0886ed554f4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;editMenuModal-1&quot;)/div[@class=&quot;modal-dialog modal-lg modal-dialog-centered&quot;]/form[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-footer&quot;]/button[@class=&quot;btn btn-primary save-btn waves-effect waves-light&quot;]/span[@class=&quot;btn-text&quot;]</value>
+      <webElementGuid>57250692-a5b8-4a2c-b57a-dda90a961e6a</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='editMenuModal-1']/div/form/div[3]/button/span[2]</value>
+      <webElementGuid>cca5bb8b-404e-46e9-964b-5816d559e380</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tampilkan di Navbar'])[2]/following::span[2]</value>
+      <webElementGuid>f7e28be4-c142-48db-90a3-42a8ea0a1b4e</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Icon'])[2]/following::span[3]</value>
+      <webElementGuid>cb491002-9656-4eb5-aa3b-c94fc699bfbd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[2]/preceding::span[1]</value>
+      <webElementGuid>bf998233-a084-430f-8e43-fd6c167f9fd6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Edit Menu'])[2]/preceding::span[1]</value>
+      <webElementGuid>e617bfc3-53c2-497c-bfee-e5b175588b13</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[3]/div/form/div[3]/button/span[2]</value>
+      <webElementGuid>ec3443e8-5bb0-4101-9a1e-c8a01ab8dc77</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//span[(text() = 'Save' or . = 'Save')]</value>
+      <webElementGuid>85bd3790-c579-4046-8a95-821dc00fa82b</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

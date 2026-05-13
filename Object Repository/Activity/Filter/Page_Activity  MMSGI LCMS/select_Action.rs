@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>select_Action</name>
+   <tag></tag>
+   <elementGuidId>add35c8b-85f4-4add-a187-1596d1a1e8f3</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//select[@id='filterAction']</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#filterAction</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#filterAction</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>select</value>
+      <webElementGuid>c37c4f26-555f-482a-8118-86a7552380e4</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>id</name>
+      <type>Main</type>
+      <value>filterAction</value>
+      <webElementGuid>7bb3eaa6-8f8b-47b9-bc1d-261b8798d39a</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-select form-select-sm</value>
+      <webElementGuid>35a72cab-4ee7-4a0f-bcd9-4f99325364a2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>
+              -- All --
+                                Create
+                                Delete
+                                Login success
+                                Logout
+                                Update
+                        </value>
+      <webElementGuid>2e35cc58-6ac4-4325-8de7-5b4b3eb85199</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;filterAction&quot;)</value>
+      <webElementGuid>b98f4d8f-664a-4a8c-a92e-83fff1b3a947</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>//select[@id='filterAction']</value>
+      <webElementGuid>436cb5c5-7b3a-4f9c-9a1c-9f35a8bff5cc</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div[2]/div/div[2]/div/div[2]/select</value>
+      <webElementGuid>3069bdf4-2986-47a2-be95-e7832d294d10</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Action'])[1]/following::select[1]</value>
+      <webElementGuid>6a642210-a331-46df-bde5-b3029d520eaf</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='User Email'])[1]/following::select[1]</value>
+      <webElementGuid>cc1a3215-6e89-4c4d-921e-0187d481c6a4</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Page'])[1]/preceding::select[1]</value>
+      <webElementGuid>af9589b3-0b84-4fdb-afa7-0f81b5b3a071</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Date Start'])[1]/preceding::select[2]</value>
+      <webElementGuid>c6cef1c2-f83e-4cec-a760-f79ce95bb618</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//select</value>
+      <webElementGuid>1f7fad64-7d46-4b37-986f-c62c928b27c5</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//select[@id = 'filterAction' and (text() = '
+              -- All --
+                                Create
+                                Delete
+                                Login success
+                                Logout
+                                Update
+                        ' or . = '
+              -- All --
+                                Create
+                                Delete
+                                Login success
+                                Logout
+                                Update
+                        ')]</value>
+      <webElementGuid>d25e9ac4-bbda-47de-8fce-3a7684aa3e54</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

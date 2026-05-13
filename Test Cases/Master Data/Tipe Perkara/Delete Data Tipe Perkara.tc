@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Delete Data Tipe Perkara</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>02d9433e-1c72-466f-9f1f-615326ee45a5</testCaseGuid>
+</TestCaseEntity>

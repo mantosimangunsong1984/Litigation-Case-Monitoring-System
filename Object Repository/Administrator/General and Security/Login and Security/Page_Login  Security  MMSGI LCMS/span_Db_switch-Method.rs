@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>span_Db_switch-Method</name>
+   <tag></tag>
+   <elementGuidId>b613b7ad-6ebc-4d04-b577-b035947dd8fc</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div[4]/div/div/div/div[2]/div/div/div/div[2]/table/tbody/tr[2]/td[2]/label/span</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>tr:nth-of-type(2) > td.text-center > label.switch.switch-success.mb-0 > span.switch-toggle-slider</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;Db 󰢻&quot;i] >> span >> nth=0</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>span</value>
+      <webElementGuid>4398f36b-5640-4bed-bdcb-d9fe834e9bc0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>switch-toggle-slider</value>
+      <webElementGuid>99aaea6f-91ed-4fae-a0d0-4eec39098e19</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;content-body&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;col-md-12&quot;]/div[@class=&quot;card shadow-sm&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;row g-4&quot;]/div[@class=&quot;col-md-6&quot;]/div[@class=&quot;card h-100 shadow-sm&quot;]/div[@class=&quot;card-body&quot;]/table[@class=&quot;table table-sm align-middle mb-0&quot;]/tbody[1]/tr[2]/td[@class=&quot;text-center&quot;]/label[@class=&quot;switch switch-success mb-0&quot;]/span[@class=&quot;switch-toggle-slider&quot;]</value>
+      <webElementGuid>eb393998-35a1-4d81-828e-96d9c339be23</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div/div/div[2]/div/div/div/div[2]/table/tbody/tr[2]/td[2]/label/span</value>
+      <webElementGuid>3b0aa579-f407-46ff-aad7-e8b58ff4581d</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Db'])[1]/following::span[1]</value>
+      <webElementGuid>ebe780f6-c0a1-4e6f-8030-053addfde2dd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Microsoft'])[1]/following::span[4]</value>
+      <webElementGuid>f3ceba2f-5f90-4240-b5b4-76658af0ecee</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Ldap'])[1]/preceding::span[3]</value>
+      <webElementGuid>eaf840f8-2e58-4cf8-bbb1-be650c60b081</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Api-auth'])[1]/preceding::span[6]</value>
+      <webElementGuid>d15f723a-2322-4d75-bbde-28fbb99e0dc1</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//tr[2]/td[2]/label/span</value>
+      <webElementGuid>1f3ed9f2-dbf6-4322-bdc7-bce67cf96516</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

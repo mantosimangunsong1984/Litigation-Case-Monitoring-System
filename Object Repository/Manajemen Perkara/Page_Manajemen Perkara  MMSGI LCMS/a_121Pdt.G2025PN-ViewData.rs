@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>a_121Pdt.G2025PN-ViewData</name>
+   <tag></tag>
+   <elementGuidId>6da87743-bbe3-4e35-bd6f-4d7300191882</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>CSS</key>
+         <value>a.fw-semibold.text-primary</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='main-wrapper']/div[4]/div/div[2]/div/div[2]/table/tbody/tr/td[2]/a</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=link[name=&quot;121/Pdt.G/2025/PN Trg&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>a</value>
+      <webElementGuid>a6c18152-dd30-4003-a83b-f16bca5676cb</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>href</name>
+      <type>Main</type>
+      <value>https://uat-lcms.mmsgi.co.id/perkara/3</value>
+      <webElementGuid>397405ae-d44e-4dde-9835-522d707bff76</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>fw-semibold text-primary</value>
+      <webElementGuid>c56d47c3-7e23-4d93-a2c4-2f35b7513ff2</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>text</name>
+      <type>Main</type>
+      <value>121/Pdt.G/2025/PN Trg</value>
+      <webElementGuid>a962d0a1-ec1c-451c-86ee-fa358ac58326</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;main-wrapper&quot;)/div[@class=&quot;content-body&quot;]/div[@class=&quot;container-fluid&quot;]/div[@class=&quot;card&quot;]/div[@class=&quot;card-body&quot;]/div[@class=&quot;table-responsive d-none d-md-block&quot;]/table[@class=&quot;table align-middle&quot;]/tbody[1]/tr[1]/td[2]/a[@class=&quot;fw-semibold text-primary&quot;]</value>
+      <webElementGuid>0f6510c3-e7e5-447d-9d2f-69add9235a15</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='main-wrapper']/div[4]/div/div[2]/div/div[2]/table/tbody/tr/td[2]/a</value>
+      <webElementGuid>76b4dc2d-6ee2-45ad-9198-472a4e844507</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:link</name>
+      <type>Main</type>
+      <value>//a[contains(text(),'121/Pdt.G/2025/PN Trg')]</value>
+      <webElementGuid>11ae8d89-b037-4f44-bec6-da8ba4592361</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Aksi'])[1]/following::a[1]</value>
+      <webElementGuid>dafb2741-e527-46e1-a794-be77ad1828d6</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Tgl. Daftar'])[1]/following::a[1]</value>
+      <webElementGuid>4b4681d3-88e6-4bf8-a156-44d10b2daa14</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='MMS Resources'])[2]/preceding::a[1]</value>
+      <webElementGuid>523fdc34-2746-4f31-84a5-6075ce4865c7</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>(.//*[normalize-space(text()) and normalize-space(.)='Perdata Gugatan'])[2]/preceding::a[1]</value>
+      <webElementGuid>139d65c1-0c65-4ab0-943e-c865a467c306</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:neighbor</name>
+      <type>Main</type>
+      <value>//*/text()[normalize-space(.)='121/Pdt.G/2025/PN Trg']/parent::*</value>
+      <webElementGuid>c6af8cef-dac0-4a8c-96ee-99853b7710ff</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:href</name>
+      <type>Main</type>
+      <value>//a[contains(@href, 'https://uat-lcms.mmsgi.co.id/perkara/3')]</value>
+      <webElementGuid>5e006511-09da-44a0-b1a1-6670374313a8</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[2]/a</value>
+      <webElementGuid>34e9feb4-9dfc-4353-9f89-3a7bb6598b47</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//a[@href = 'https://uat-lcms.mmsgi.co.id/perkara/3' and (text() = '121/Pdt.G/2025/PN Trg' or . = '121/Pdt.G/2025/PN Trg')]</value>
+      <webElementGuid>5bc83c86-9255-4a73-9f9a-ff68ccc71d83</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_Deactivated</name>
+   <tag></tag>
+   <elementGuidId>f57dc1a7-723d-410b-b51c-2fa53f7e3c3f</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//table[@id='userTable']/tbody/tr/td[6]/button[3]/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-account-off</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 Firman Sahlani firman.sahlani@mmsgi.co.id Yes Superadmin Administrator 󰏫 󰆴 󰀒&quot;i] >> internal:attr=[title=&quot;Deactivate&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>95dc1c4b-d4b8-453f-9991-543a559a0e9c</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-account-off</value>
+      <webElementGuid>c72e905b-7df1-40ce-8cb4-05b8c5e40099</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;userTable&quot;)/tbody[1]/tr[@class=&quot;odd&quot;]/td[6]/button[@class=&quot;btn btn-sm btn-icon btn-warning toggleUser&quot;]/i[@class=&quot;mdi mdi-account-off&quot;]</value>
+      <webElementGuid>9f47e4df-ab1f-4d44-9b03-40bcedf9cf8b</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//table[@id='userTable']/tbody/tr/td[6]/button[3]/i</value>
+      <webElementGuid>1cb58fc5-a197-42a4-b72b-a6b92cb16926</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//button[3]/i</value>
+      <webElementGuid>1a2ca68f-c98f-42f2-806b-45e61bf218c3</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

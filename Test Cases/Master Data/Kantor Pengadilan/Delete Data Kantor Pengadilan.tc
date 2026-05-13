@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<TestCaseEntity>
+   <description></description>
+   <name>Delete Data Kantor Pengadilan</name>
+   <tag></tag>
+   <comment></comment>
+   <recordOption>OTHER</recordOption>
+   <testCaseGuid>fad508c3-6ef4-441b-aafc-5d6aaaaf2b5c</testCaseGuid>
+</TestCaseEntity>

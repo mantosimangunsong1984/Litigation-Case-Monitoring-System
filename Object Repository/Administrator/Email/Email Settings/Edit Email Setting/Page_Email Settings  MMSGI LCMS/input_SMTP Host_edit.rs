@@ -1,0 +1,106 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>input_SMTP Host_edit</name>
+   <tag></tag>
+   <elementGuidId>c04c23ea-f863-4192-a68a-c56a252f9feb</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@name='smtp_host'])[2]</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>#smtpFieldsEdit > div.row.g-3 > div.col-md-6 > input[name=&quot;smtp_host&quot;]</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>#smtpFieldsEdit input[name=&quot;smtp_host&quot;]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>input</value>
+      <webElementGuid>17c0928f-26f6-4c60-aa33-1c9562dd3f21</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>type</name>
+      <type>Main</type>
+      <value>text</value>
+      <webElementGuid>79f60e8b-af39-4a73-be11-cc573f53d52f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>name</name>
+      <type>Main</type>
+      <value>smtp_host</value>
+      <webElementGuid>5345f303-67ce-4c18-aeba-f984e309c26b</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>value</name>
+      <type>Main</type>
+      <value>Sample Host</value>
+      <webElementGuid>ad9d0b00-a74e-4074-96b3-98f23b58eebf</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>form-control</value>
+      <webElementGuid>46e2f0ef-3ef0-4f08-a521-0dc3075fce21</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;smtpFieldsEdit&quot;)/div[@class=&quot;row g-3&quot;]/div[@class=&quot;col-md-6&quot;]/input[@class=&quot;form-control&quot;]</value>
+      <webElementGuid>b5180847-166b-4ce0-87b1-15c9a5cd7407</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:attributes</name>
+      <type>Main</type>
+      <value>(//input[@name='smtp_host'])[2]</value>
+      <webElementGuid>30f9f6e5-ea96-4000-a7a3-41d72e4d5abd</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='smtpFieldsEdit']/div/div/input</value>
+      <webElementGuid>6d552fd0-676a-4862-a7d1-9196ed414e4a</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//div[5]/div/form/div/div[2]/div[2]/div/div/input</value>
+      <webElementGuid>eb49ad2d-c4f1-4b5d-85a6-149e772fbb44</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:customAttributes</name>
+      <type>Main</type>
+      <value>//input[@type = 'text' and @name = 'smtp_host']</value>
+      <webElementGuid>aacf390e-788e-4f04-8954-8c33aaa746d7</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>
