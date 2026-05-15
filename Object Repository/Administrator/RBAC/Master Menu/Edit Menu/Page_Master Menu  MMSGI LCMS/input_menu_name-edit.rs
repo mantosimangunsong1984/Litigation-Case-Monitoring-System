@@ -6,12 +6,12 @@
    <elementGuidId>80da1761-d533-4f97-826e-767a34a6d12c</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>(//input[@name='menu_name'])[2]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#editMenuModal-1 > div.modal-dialog.modal-lg.modal-dialog-centered > form.modal-content > div.modal-body > div.mb-3 > input[name=&quot;menu_name&quot;]</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@name='menu_name'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>41a0ed40-0c39-49c3-9e9d-9ec22ce8ce61</webElementGuid>
+      <webElementGuid>53828638-a454-4746-9af6-f5137fa5ed59</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>a165c8db-18dd-43bc-b754-b1037e37d73e</webElementGuid>
+      <webElementGuid>af418aa9-7d91-468d-83b6-4b0400f89619</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>name</name>
       <type>Main</type>
       <value>menu_name</value>
-      <webElementGuid>f38288bb-d6e3-45ad-9af4-093ebcafa100</webElementGuid>
+      <webElementGuid>b90074b1-782a-4a20-88a3-19e1ac7cef4a</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>54a46890-a32e-4b70-8e9d-ad3034d5ce5c</webElementGuid>
+      <webElementGuid>f3628c47-9678-4f6a-a1f5-0d3a0ad6cc87</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>value</name>
       <type>Main</type>
       <value>Dashboard</value>
-      <webElementGuid>e9a6b888-a6a6-4e07-b148-7b0e5cc41061</webElementGuid>
+      <webElementGuid>410e4ec7-84fe-4d0f-8490-5934b471a3a4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;editMenuModal-1&quot;)/div[@class=&quot;modal-dialog modal-lg modal-dialog-centered&quot;]/form[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/div[@class=&quot;mb-3&quot;]/input[@class=&quot;form-control&quot;]</value>
-      <webElementGuid>bf1bacc1-fa7a-45e4-abb6-82c06e1a0d7d</webElementGuid>
+      <webElementGuid>560bb51a-de0c-40d9-981a-d59f8da4a4fe</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@name='menu_name'])[2]</value>
-      <webElementGuid>fde4ab02-abbe-4fc6-820c-0d4f6c0d7dc6</webElementGuid>
+      <webElementGuid>b6b48a2d-5b38-4295-aaf6-dd4e97b87f98</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='editMenuModal-1']/div/form/div[2]/div/input</value>
-      <webElementGuid>d5267b7f-ce0e-4564-a7cf-670e4534354e</webElementGuid>
+      <webElementGuid>a999eb8d-47e3-4b58-99e6-f44888e2d566</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/form/div[2]/div/input</value>
-      <webElementGuid>78ab0559-984b-4f7d-9424-10b84df63e1f</webElementGuid>
+      <webElementGuid>175db5b3-6f74-4ac3-9675-59db9ed40706</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +101,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'text' and @name = 'menu_name']</value>
-      <webElementGuid>236af3fb-1960-4840-9aeb-f6801e67b9d2</webElementGuid>
+      <webElementGuid>87e49438-92fd-4210-9ee9-d53650bf071d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

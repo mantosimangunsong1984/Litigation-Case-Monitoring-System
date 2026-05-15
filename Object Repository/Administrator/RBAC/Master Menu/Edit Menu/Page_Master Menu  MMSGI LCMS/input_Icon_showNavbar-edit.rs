@@ -6,12 +6,12 @@
    <elementGuidId>fe754cca-6c80-43f8-8700-6469f3a8c7b7</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//input[@id='showInNavbarEdit-1']</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#showInNavbarEdit-1</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//input[starts-with(@id,'showInNavbarEdit-')]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>0667a4d6-5f41-4f19-8ac7-bc32a2f246c3</webElementGuid>
+      <webElementGuid>492d9628-8f68-4558-8a8f-222b15114d35</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-check-input</value>
-      <webElementGuid>78f1d921-ac66-4d85-b3e8-e0211968ffe8</webElementGuid>
+      <webElementGuid>b1529036-8296-4161-aa75-7f0f24dd4ff2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>type</name>
       <type>Main</type>
       <value>checkbox</value>
-      <webElementGuid>cec44328-f733-43e5-b7b5-85b9a7f7eabe</webElementGuid>
+      <webElementGuid>3b0b44e7-bf64-4db6-9b71-1af528500d9b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +53,7 @@
       <name>name</name>
       <type>Main</type>
       <value>show_in_navbar</value>
-      <webElementGuid>4317ab36-57db-4d73-bc07-d8c490a3e9d7</webElementGuid>
+      <webElementGuid>7775de59-0c1b-4e87-90c4-d88ecad11a13</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -61,7 +61,7 @@
       <name>id</name>
       <type>Main</type>
       <value>showInNavbarEdit-1</value>
-      <webElementGuid>f17032b7-d4f9-42b7-ac9b-b97fece5c58a</webElementGuid>
+      <webElementGuid>40b352ad-198e-4976-be57-a53ed05aad57</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>value</name>
       <type>Main</type>
       <value>1</value>
-      <webElementGuid>76ec1e0a-0441-447c-95f9-60eb0df01b91</webElementGuid>
+      <webElementGuid>6a7894f7-3b14-492c-9ef2-3bb9b8ea9281</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;showInNavbarEdit-1&quot;)</value>
-      <webElementGuid>fc0636e1-0308-4ed1-b0eb-efec799c11f2</webElementGuid>
+      <webElementGuid>b748697d-3259-4539-a3a6-006a05af7e90</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>//input[@id='showInNavbarEdit-1']</value>
-      <webElementGuid>8b3ed5e6-b5ef-4f60-b949-b6d59a63536d</webElementGuid>
+      <webElementGuid>9aa4a144-467e-4bf7-a1c6-f34ac08eac21</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='editMenuModal-1']/div/form/div[2]/div[4]/div/input</value>
-      <webElementGuid>aa1a3d88-7a6b-4cd9-8364-bb37241bc91d</webElementGuid>
+      <webElementGuid>44132f6f-fac6-42f8-965e-875932744791</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/form/div[2]/div[4]/div/input</value>
-      <webElementGuid>21f81872-1d51-460b-af6c-cdee17968c7b</webElementGuid>
+      <webElementGuid>b659160a-9c4e-4d47-8057-8f31a4bc17a9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'checkbox' and @name = 'show_in_navbar' and @id = 'showInNavbarEdit-1']</value>
-      <webElementGuid>9dbfdf8b-1a7a-435e-8221-f2a5ae2ca4d6</webElementGuid>
+      <webElementGuid>d5f32a2c-b153-4f57-99df-d6f8035153b7</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>(//input[@name='kode'])[7]</value>
+         <value>(//input[@name='kode'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>09e50a40-6398-4aaf-8cf0-6de260ea39d5</webElementGuid>
+      <webElementGuid>24da7e8a-2c9e-4d1c-8727-57840e3584db</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>95e5cc87-5719-463c-ac36-b38d2743d5ec</webElementGuid>
+      <webElementGuid>3b6f39a8-c132-4e09-be30-2e424a23c90e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>name</name>
       <type>Main</type>
       <value>kode</value>
-      <webElementGuid>5a01ec25-08a9-4a04-b6cd-b9b697c6946b</webElementGuid>
+      <webElementGuid>5574de22-2c99-4248-9813-4ede0aedc093</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>b8759238-e1e7-471e-8ba9-00c29d78d8d3</webElementGuid>
+      <webElementGuid>00276478-a084-497a-b785-c7b81ec3341b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>maxlength</name>
       <type>Main</type>
       <value>20</value>
-      <webElementGuid>ce212bbd-96b9-4488-8521-62be23e010c6</webElementGuid>
+      <webElementGuid>9fc807cb-b2ee-4858-816a-b1314280ebba</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;addModal&quot;)/div[@class=&quot;modal-dialog&quot;]/form[1]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/div[@class=&quot;mb-3&quot;]/input[@class=&quot;form-control&quot;]</value>
-      <webElementGuid>51f6ce53-b517-4544-a858-2f1c9c25c958</webElementGuid>
+      <webElementGuid>ebf4c3ad-b42d-43d1-9c16-be4f87ba98b0</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@name='kode'])[7]</value>
-      <webElementGuid>b70be134-b142-4d48-9d9a-dfc482b35671</webElementGuid>
+      <webElementGuid>46626f84-daf7-4821-a27f-52c0c3d3e943</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='addModal']/div/form/div/div[2]/div/input</value>
-      <webElementGuid>75117306-0120-4289-877b-d3bd0815e8d6</webElementGuid>
+      <webElementGuid>f85d369a-b990-4f18-b666-649d1be05fbd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/div/div[2]/div/input</value>
-      <webElementGuid>84934339-3eeb-4eb2-a936-2fc81f32ed3b</webElementGuid>
+      <webElementGuid>0376c89a-dd06-47de-b50d-a9736d648912</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,6 +101,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'text' and @name = 'kode']</value>
-      <webElementGuid>72afe49b-b11d-4416-a756-334906b3f5c6</webElementGuid>
+      <webElementGuid>174e0e38-fef2-42c3-96f6-91146cada048</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

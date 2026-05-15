@@ -6,12 +6,12 @@
    <elementGuidId>1a420fcf-41aa-4f1c-9b5f-6019df21caab</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>//div[@id='editMenuModal-1']/div/form/div[3]/button/span[2]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>#editMenuModal-1 > div.modal-dialog.modal-lg.modal-dialog-centered > form.modal-content > div.modal-footer > button.btn.btn-primary.save-btn.waves-effect.waves-light > span.btn-text</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[starts-with(@id,'editMenuModal-')]//button</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>span</value>
-      <webElementGuid>6124a7e6-5fd6-4a3f-9d2e-7a5cb2b13ffe</webElementGuid>
+      <webElementGuid>b4c1bbfc-f7d3-43de-9d9c-c9c3f847e43e</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn-text</value>
-      <webElementGuid>b0fc1e37-bfad-4a1e-aeb8-2caa768e3d75</webElementGuid>
+      <webElementGuid>5ced1a31-9657-4052-b0a1-edba305baf48</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Save</value>
-      <webElementGuid>90dd815a-443c-4ffe-92c0-f0886ed554f4</webElementGuid>
+      <webElementGuid>698c20d1-1020-4eab-98c1-fad0ae8588a2</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;editMenuModal-1&quot;)/div[@class=&quot;modal-dialog modal-lg modal-dialog-centered&quot;]/form[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-footer&quot;]/button[@class=&quot;btn btn-primary save-btn waves-effect waves-light&quot;]/span[@class=&quot;btn-text&quot;]</value>
-      <webElementGuid>57250692-a5b8-4a2c-b57a-dda90a961e6a</webElementGuid>
+      <webElementGuid>8efbc2ca-221d-4d2a-aef8-3e34970d2cc6</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='editMenuModal-1']/div/form/div[3]/button/span[2]</value>
-      <webElementGuid>cca5bb8b-404e-46e9-964b-5816d559e380</webElementGuid>
+      <webElementGuid>da26b90d-9bef-4f50-b9e5-6a909b2b381f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Tampilkan di Navbar'])[2]/following::span[2]</value>
-      <webElementGuid>f7e28be4-c142-48db-90a3-42a8ea0a1b4e</webElementGuid>
+      <webElementGuid>8c6ccecf-6c1e-467d-983a-c88dfff76e5e</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Icon'])[2]/following::span[3]</value>
-      <webElementGuid>cb491002-9656-4eb5-aa3b-c94fc699bfbd</webElementGuid>
+      <webElementGuid>a7933e43-9af4-40e2-974c-d9a0f414c98b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Cancel'])[2]/preceding::span[1]</value>
-      <webElementGuid>bf998233-a084-430f-8e43-fd6c167f9fd6</webElementGuid>
+      <webElementGuid>9ee38d0f-03ff-4f90-85e9-e0cbad6894e5</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Edit Menu'])[2]/preceding::span[1]</value>
-      <webElementGuid>e617bfc3-53c2-497c-bfee-e5b175588b13</webElementGuid>
+      <webElementGuid>d1a892d3-0f8d-4b48-8296-69105b7addce</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//div[3]/div/form/div[3]/button/span[2]</value>
-      <webElementGuid>ec3443e8-5bb0-4101-9a1e-c8a01ab8dc77</webElementGuid>
+      <webElementGuid>50628c38-3d05-47c7-a71c-c75b2af62324</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//span[(text() = 'Save' or . = 'Save')]</value>
-      <webElementGuid>85bd3790-c579-4046-8a95-821dc00fa82b</webElementGuid>
+      <webElementGuid>8f9454fa-23c5-4986-a0cc-0a4f5a92ed9a</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

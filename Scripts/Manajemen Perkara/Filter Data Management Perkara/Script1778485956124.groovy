@@ -23,9 +23,7 @@ WebUI.click(findTestObject('Manajemen Perkara/Page_Dashboard Perkara  MMSGI LCMS
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/i_Filter_Arrow'))
-
-WebUI.setText(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/input_Filter_search'), '492/Pdt.G/2026/PN JKT.SEL')
+WebUI.setText(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/input_Filter_search'), '320/Pdt.G/2026/PN Jkt.Utr')
 
 not_run: WebUI.selectOptionByLabel(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/select_Pillars'), 
     'MMS Solution', false)

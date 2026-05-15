@@ -6,12 +6,12 @@
    <elementGuidId>3cbbad1d-9862-498b-9b2d-3164524634c6</elementGuidId>
    <selectorCollection>
       <entry>
-         <key>XPATH</key>
-         <value>(//input[@type='search'])[2]</value>
-      </entry>
-      <entry>
          <key>CSS</key>
          <value>input.select2-search__field</value>
+      </entry>
+      <entry>
+         <key>XPATH</key>
+         <value>(//input[@type='search'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>00cefbd2-62f2-462c-941a-a4cb4b677784</webElementGuid>
+      <webElementGuid>ab572adb-14f8-4b5f-af18-d67dc3baea45</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -37,7 +37,7 @@
       <name>class</name>
       <type>Main</type>
       <value>select2-search__field</value>
-      <webElementGuid>e094250e-ff62-4d5c-99d6-319d18e4e6be</webElementGuid>
+      <webElementGuid>0841647e-4b5f-46a0-827d-c44fb6f4684f</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>type</name>
       <type>Main</type>
       <value>search</value>
-      <webElementGuid>e670d40d-07d2-4dcc-8099-692d146c254b</webElementGuid>
+      <webElementGuid>c9f7679f-ef6a-4935-9134-7a5e75f251c4</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>tabindex</name>
       <type>Main</type>
       <value>0</value>
-      <webElementGuid>21e80bbf-57db-4abd-9af8-850e8707f3ef</webElementGuid>
+      <webElementGuid>924ed3a8-c0aa-41c7-be84-f219d379202b</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>autocomplete</name>
       <type>Main</type>
       <value>off</value>
-      <webElementGuid>139715fc-c1b5-4551-8d6e-0859c3d8f515</webElementGuid>
+      <webElementGuid>61c25e98-50c7-4c4b-9c06-8fe14a71b95d</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>autocorrect</name>
       <type>Main</type>
       <value>off</value>
-      <webElementGuid>d6dbcf17-3588-458c-a1a9-c0e439a81067</webElementGuid>
+      <webElementGuid>cd75d39c-0bcb-4cdd-bcbd-ec125db09816</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>autocapitalize</name>
       <type>Main</type>
       <value>none</value>
-      <webElementGuid>55b9e7c7-f824-4ac1-b1d5-075c55f36f95</webElementGuid>
+      <webElementGuid>66c24cf6-a6c7-4cc3-904a-38777bc0d489</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>spellcheck</name>
       <type>Main</type>
       <value>false</value>
-      <webElementGuid>dbd2020f-253d-4977-b8ed-1f5bf63a6329</webElementGuid>
+      <webElementGuid>06c5281a-ec5a-473d-a11a-5f30cf1410c0</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>role</name>
       <type>Main</type>
       <value>textbox</value>
-      <webElementGuid>4535c28f-d7e1-45d0-aa58-e1cb7d3dfe64</webElementGuid>
+      <webElementGuid>ad783e25-2ebf-47bc-a205-8b2beff25c55</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;editMenuModal-1&quot;)/span[@class=&quot;select2-container select2-container--default select2-container--open&quot;]/span[@class=&quot;select2-dropdown select2-dropdown--below&quot;]/span[@class=&quot;select2-search select2-search--dropdown&quot;]/input[@class=&quot;select2-search__field&quot;]</value>
-      <webElementGuid>d67f80b1-98ef-4e93-ae18-c4cb1236223a</webElementGuid>
+      <webElementGuid>4fb8311b-01ad-4507-91a0-027b9107cdd3</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,7 +109,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@type='search'])[2]</value>
-      <webElementGuid>186f3591-16d2-401c-ba90-e10da6d22410</webElementGuid>
+      <webElementGuid>47d8039a-195c-488f-bcff-ff1f8159c04b</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -117,7 +117,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='editMenuModal-1']/span/span/span/input</value>
-      <webElementGuid>76354b74-eb45-45d1-8138-607012658081</webElementGuid>
+      <webElementGuid>09fb37dd-d883-46c7-8e2e-facc591e58be</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -125,7 +125,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//span/input</value>
-      <webElementGuid>a057f34d-659c-470e-89de-56ce644006a0</webElementGuid>
+      <webElementGuid>3fd0a1ed-b110-4adb-94a8-679bb7ccaf7f</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -133,6 +133,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'search']</value>
-      <webElementGuid>b9e989c9-2bb5-4d46-b069-a20e10c0563d</webElementGuid>
+      <webElementGuid>383bb320-b4e1-402e-ab8d-66e355a23129</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

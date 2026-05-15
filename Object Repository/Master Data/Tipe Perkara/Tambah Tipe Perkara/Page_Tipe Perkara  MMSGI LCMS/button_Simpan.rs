@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>(//button[@type='submit'])[12]</value>
+         <value>(//button[@type='submit'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>button</value>
-      <webElementGuid>9e66d083-7208-49b0-9b3e-3c15ffd32759</webElementGuid>
+      <webElementGuid>6dfd9b61-0679-416f-83c6-bc0d3c6826ca</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>type</name>
       <type>Main</type>
       <value>submit</value>
-      <webElementGuid>fdfaba92-b2d2-4846-b3d6-5880a2fdead8</webElementGuid>
+      <webElementGuid>4554f6dc-5b34-4772-9e93-16f90147b13c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>btn btn-primary waves-effect waves-light</value>
-      <webElementGuid>68b53edc-6b75-4aff-b0d4-54238533d93b</webElementGuid>
+      <webElementGuid>b8c2234d-a672-4909-917f-7aabe0d27a4c</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -53,7 +53,7 @@
       <name>text</name>
       <type>Main</type>
       <value>Simpan</value>
-      <webElementGuid>468c96f0-aed2-4b0e-932c-7ee9c571ed81</webElementGuid>
+      <webElementGuid>9b01d643-7a98-4e76-b022-3701642e46ff</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;addModal&quot;)/div[@class=&quot;modal-dialog&quot;]/form[1]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-footer&quot;]/button[@class=&quot;btn btn-primary waves-effect waves-light&quot;]</value>
-      <webElementGuid>fd65f6e1-42f9-4a72-82a2-7e2f23b7c41d</webElementGuid>
+      <webElementGuid>a4577961-8222-4828-9f6d-c280131241a8</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//button[@type='submit'])[12]</value>
-      <webElementGuid>a6fd65b9-706c-447d-974d-6dc7dde0deb8</webElementGuid>
+      <webElementGuid>5e617b03-45cd-4f9e-af29-ba91b7fa18f2</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='addModal']/div/form/div/div[3]/button[2]</value>
-      <webElementGuid>e449db46-87b5-4328-ad91-43ceb6824ba4</webElementGuid>
+      <webElementGuid>68e1a5ce-0fc2-4382-bf61-301cd3bfb099</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[6]/following::button[1]</value>
-      <webElementGuid>4bf4077b-9623-4098-b5e0-3e93bcbbe4ab</webElementGuid>
+      <webElementGuid>71963673-f2b5-4eb0-af9e-afc2d53edf66</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,7 +93,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[18]/following::button[2]</value>
-      <webElementGuid>081f2e6a-a3eb-43e3-a399-d9c6275a012b</webElementGuid>
+      <webElementGuid>be392808-848d-40e6-8d6f-4ba03dc8f4d0</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -101,7 +101,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/div/div[3]/button[2]</value>
-      <webElementGuid>7ce8cddf-43a8-4029-a5f9-dab35dfea349</webElementGuid>
+      <webElementGuid>b63bebca-eac5-4221-9b42-464f1201d0c9</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -109,6 +109,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//button[@type = 'submit' and (text() = 'Simpan' or . = 'Simpan')]</value>
-      <webElementGuid>e5f682b8-34ca-49a8-a865-50e33315b38d</webElementGuid>
+      <webElementGuid>17df012c-b4ac-488c-83ed-483101bb8c62</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

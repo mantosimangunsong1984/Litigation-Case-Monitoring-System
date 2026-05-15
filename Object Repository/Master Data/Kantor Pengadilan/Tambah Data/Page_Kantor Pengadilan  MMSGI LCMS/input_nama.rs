@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>(//input[@name='nama'])[7]</value>
+         <value>(//input[@name='nama'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>input</value>
-      <webElementGuid>d723a682-2606-49e4-ba48-6e324f99bc6f</webElementGuid>
+      <webElementGuid>d3432b7d-22ec-4cc0-9151-c4a5909e8497</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>type</name>
       <type>Main</type>
       <value>text</value>
-      <webElementGuid>6878de81-1f59-4f3a-999f-183b9e4d522e</webElementGuid>
+      <webElementGuid>b304c65c-0925-4d67-8d5a-91f14bb7e943</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -45,7 +45,7 @@
       <name>name</name>
       <type>Main</type>
       <value>nama</value>
-      <webElementGuid>5ef4464a-0030-4ce0-82af-7f38d3bc5cf8</webElementGuid>
+      <webElementGuid>c1edb6e7-89b3-44a4-8176-6b798a1b5bc9</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -53,7 +53,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-control</value>
-      <webElementGuid>43b42a4c-5884-482e-b29e-6048b3bbd887</webElementGuid>
+      <webElementGuid>d507cbdb-6b7a-4103-aa39-87e021976798</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -61,7 +61,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;addModal&quot;)/div[@class=&quot;modal-dialog&quot;]/form[1]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/div[@class=&quot;mb-3&quot;]/input[@class=&quot;form-control&quot;]</value>
-      <webElementGuid>6daa80ee-9780-411a-a8f5-bba8f243f9e9</webElementGuid>
+      <webElementGuid>ae89ba02-ea28-4d64-84c1-a189d53f4e23</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -69,7 +69,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//input[@name='nama'])[7]</value>
-      <webElementGuid>20e73392-d870-40aa-bea9-e6d305b31e8a</webElementGuid>
+      <webElementGuid>9dc8e9a8-7199-4149-a8ab-f312ff8a1339</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -77,7 +77,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='addModal']/div/form/div/div[2]/div[2]/input</value>
-      <webElementGuid>9a65f71f-35f5-4086-a79a-9ee1f9412f6b</webElementGuid>
+      <webElementGuid>31737808-cf42-41b7-ac4f-b8848ff50ffd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -85,7 +85,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/div/div[2]/div[2]/input</value>
-      <webElementGuid>a21c53f8-a592-49ca-9370-94ac0082398b</webElementGuid>
+      <webElementGuid>a9a3abc0-d06f-4e12-a785-573a059c4ef3</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -93,6 +93,6 @@
       <name>xpath:customAttributes</name>
       <type>Main</type>
       <value>//input[@type = 'text' and @name = 'nama']</value>
-      <webElementGuid>d2ca75e7-2e8c-40bd-ae31-eaf2c87b7a4c</webElementGuid>
+      <webElementGuid>b8ac6cea-63aa-42f5-9f68-9f880b6a695d</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

@@ -11,7 +11,7 @@
       </entry>
       <entry>
          <key>XPATH</key>
-         <value>(//select[@name='kategori'])[6]</value>
+         <value>(//select[@name='kategori'])[last()]</value>
       </entry>
    </selectorCollection>
    <selectorMethod>XPATH</selectorMethod>
@@ -29,7 +29,7 @@
       <name>tag</name>
       <type>Main</type>
       <value>select</value>
-      <webElementGuid>9c4a8b1e-a238-4845-8f6e-7279fbbccdd5</webElementGuid>
+      <webElementGuid>e7342bbc-c675-46a2-8110-498aa2d030c1</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -37,7 +37,7 @@
       <name>name</name>
       <type>Main</type>
       <value>kategori</value>
-      <webElementGuid>a6a2cba7-3b73-456f-998e-ffee5351777f</webElementGuid>
+      <webElementGuid>4ea438c7-8861-4524-ba8e-7bb901e37f79</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -45,7 +45,7 @@
       <name>class</name>
       <type>Main</type>
       <value>form-select</value>
-      <webElementGuid>24752ce7-b89c-4f8b-bb49-8eebb4d295d8</webElementGuid>
+      <webElementGuid>46b15645-82f4-45f6-a3e4-b158d0486b77</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>true</isSelected>
@@ -58,7 +58,7 @@
               Pidana
               Khusus
             </value>
-      <webElementGuid>d8c135e9-0b70-4cc0-a433-ae9812bf9393</webElementGuid>
+      <webElementGuid>6927656b-16ae-4692-b4b8-2e3b3c1e8278</webElementGuid>
    </webElementProperties>
    <webElementProperties>
       <isSelected>false</isSelected>
@@ -66,7 +66,7 @@
       <name>xpath</name>
       <type>Main</type>
       <value>id(&quot;addModal&quot;)/div[@class=&quot;modal-dialog&quot;]/form[1]/div[@class=&quot;modal-content&quot;]/div[@class=&quot;modal-body&quot;]/div[@class=&quot;mb-3&quot;]/select[@class=&quot;form-select&quot;]</value>
-      <webElementGuid>9321e543-5668-4558-84e8-ba5101a773c7</webElementGuid>
+      <webElementGuid>93d29a9e-6fdc-4f74-a8b0-3b61e37967c5</webElementGuid>
    </webElementProperties>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -74,7 +74,7 @@
       <name>xpath:attributes</name>
       <type>Main</type>
       <value>(//select[@name='kategori'])[6]</value>
-      <webElementGuid>4f7f9f70-d266-4ba8-ad35-754273f7a0cb</webElementGuid>
+      <webElementGuid>6467a849-6c9e-4f9f-9b3e-e1293dc34f54</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -82,7 +82,7 @@
       <name>xpath:idRelative</name>
       <type>Main</type>
       <value>//div[@id='addModal']/div/form/div/div[2]/div[3]/select</value>
-      <webElementGuid>3fd69446-6beb-486d-b603-7a2902a7d46f</webElementGuid>
+      <webElementGuid>dd1a9d4c-a51c-4938-85ca-05fa16f69281</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -90,7 +90,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='*'])[18]/following::select[1]</value>
-      <webElementGuid>b71703a3-519e-4b19-b35a-cf452fb18952</webElementGuid>
+      <webElementGuid>a4602b56-a11c-49a2-b09e-9c864627e1ee</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -98,7 +98,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Batal'])[6]/preceding::select[1]</value>
-      <webElementGuid>bc1deaa7-f63a-4dd5-adc1-72e7bea37fc0</webElementGuid>
+      <webElementGuid>24e9ee62-7870-4550-aa3d-a4ba94df44cd</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -106,7 +106,7 @@
       <name>xpath:neighbor</name>
       <type>Main</type>
       <value>(.//*[normalize-space(text()) and normalize-space(.)='Simpan'])[6]/preceding::select[1]</value>
-      <webElementGuid>a081c77e-f0e3-48f0-8df4-151d28fdbf5f</webElementGuid>
+      <webElementGuid>10d384e6-a273-4483-81bb-0ee17eb76814</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -114,7 +114,7 @@
       <name>xpath:position</name>
       <type>Main</type>
       <value>//form/div/div[2]/div[3]/select</value>
-      <webElementGuid>ecfe9dad-ad20-4269-8cac-4e69d89da3f2</webElementGuid>
+      <webElementGuid>b091d80a-3714-4681-a949-e4200db1f072</webElementGuid>
    </webElementXpaths>
    <webElementXpaths>
       <isSelected>false</isSelected>
@@ -132,6 +132,6 @@
               Pidana
               Khusus
             ')]</value>
-      <webElementGuid>58c4461a-efd7-4916-bfa2-deea605fa679</webElementGuid>
+      <webElementGuid>0f0a9346-70b8-448c-a944-82789efa2186</webElementGuid>
    </webElementXpaths>
 </WebElementEntity>

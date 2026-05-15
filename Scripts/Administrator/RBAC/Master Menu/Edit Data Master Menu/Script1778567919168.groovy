@@ -32,8 +32,10 @@ WebUI.click(findTestObject('Administrator/RBAC/Master Menu/Edit Menu/Page_Master
 WebUI.click(findTestObject('Administrator/RBAC/Master Menu/Edit Menu/Page_Master Menu  MMSGI LCMS/input_Icon_showNavbar-edit'), 
     FailureHandling.STOP_ON_FAILURE)
 
-not_run: WebUI.click(findTestObject('Administrator/RBAC/Master Menu/Edit Menu/Page_Master Menu  MMSGI LCMS/span_Save-edit'), 
+WebUI.click(findTestObject('Administrator/RBAC/Master Menu/Edit Menu/Page_Master Menu  MMSGI LCMS/input_Icon_showNavbar-edit'), 
     FailureHandling.STOP_ON_FAILURE)
+
+WebUI.click(findTestObject('Administrator/RBAC/Master Menu/Edit Menu/Page_Master Menu  MMSGI LCMS/span_Save-edit'), FailureHandling.STOP_ON_FAILURE)
 
 WebUI.delay(2)
 

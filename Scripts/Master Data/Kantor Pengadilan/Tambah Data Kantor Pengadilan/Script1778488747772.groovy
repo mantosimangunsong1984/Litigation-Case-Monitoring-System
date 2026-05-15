@@ -25,18 +25,16 @@ WebUI.delay(1)
 
 WebUI.click(findTestObject('Master Data/Kantor Pengadilan/Page_Tipe Perkara  MMSGI LCMS/a_Kantor Pengadilan'))
 
-WebUI.delay(2)
-
-WebUI.click(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/i_Tambah Data'))
+WebUI.click(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/button_Tambah Data'))
 
 WebUI.setText(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/input_kode'), 
-    'BTK')
+    'BTK Kalteng')
 
 WebUI.setText(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/input_nama'), 
-    'PN BUNTOK')
+    'PN BUNTOK Kalteng')
 
 WebUI.setText(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/input_Kota'), 
-    'BUNTOK')
+    'BUNTOK Kalteng')
 
 WebUI.click(findTestObject('Master Data/Kantor Pengadilan/Tambah Data/Page_Kantor Pengadilan  MMSGI LCMS/button_Simpan'))
 
