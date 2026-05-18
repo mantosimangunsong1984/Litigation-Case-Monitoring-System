@@ -19,13 +19,11 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('Login/Microsoft/Login Positive - Already Remembered'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.click(findTestObject('Manajemen Perkara/Page_Dashboard Perkara  MMSGI LCMS/span_Manajemen Perkara'))
+WebUI.click(findTestObject('Daftar Perkara/Page_Dashboard Perkara  MMSGI LCMS/span_Daftar Perkara'))
 
 WebUI.delay(2)
 
-WebUI.click(findTestObject('Manajemen Perkara/Page_Manajemen Perkara  MMSGI LCMS/i_PN Tenggarong_delete'))
-
-WebUI.click(findTestObject('Manajemen Perkara/Page_Manajemen Perkara  MMSGI LCMS/button_Batal'))
+WebUI.click(findTestObject('Daftar Perkara/Page_Daftar Perkara  MMSGI LCMS/i_detail'))
 
 WebUI.delay(2)
 

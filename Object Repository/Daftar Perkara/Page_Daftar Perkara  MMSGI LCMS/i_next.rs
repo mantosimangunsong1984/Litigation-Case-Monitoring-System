@@ -1,0 +1,74 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_next</name>
+   <tag></tag>
+   <elementGuidId>c77efd6d-68d4-430e-9e67-e314a7d1c456</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//div[@id='perkaraPagination']/nav/ul/li[4]/a/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-chevron-right.fs-6</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:label=&quot;Halaman berikutnya&quot;i</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>fe0db3cc-bc32-471c-8ce0-8f9f9f769ace</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-chevron-right fs-6</value>
+      <webElementGuid>ea0c3297-2eaa-4bbc-bd8c-506cdf66ed31</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>aria-hidden</name>
+      <type>Main</type>
+      <value>true</value>
+      <webElementGuid>5428ebba-f194-498d-a1a0-667a068ff662</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;perkaraPagination&quot;)/nav[1]/ul[@class=&quot;pagination pagination-sm mb-0&quot;]/li[@class=&quot;page-item&quot;]/a[@class=&quot;page-link d-flex align-items-center justify-content-center waves-effect&quot;]/i[@class=&quot;mdi mdi-chevron-right fs-6&quot;]</value>
+      <webElementGuid>5ca1a975-c53f-4baf-96cd-d83a72a7464f</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//div[@id='perkaraPagination']/nav/ul/li[4]/a/i</value>
+      <webElementGuid>dca176d6-504b-4b72-9770-159713fa6947</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//nav/ul/li[4]/a/i</value>
+      <webElementGuid>bd1d187b-a8d3-43d9-8de9-9bd14ecc2158</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

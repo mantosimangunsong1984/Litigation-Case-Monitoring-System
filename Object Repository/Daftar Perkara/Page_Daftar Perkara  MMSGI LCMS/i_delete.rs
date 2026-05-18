@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_delete</name>
+   <tag></tag>
+   <elementGuidId>9fa05c91-66f7-4bad-8525-a3048fa14847</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tbody[@id='perkaraTableBody']/tr/td[8]/button/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-delete</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 321/Pdt.G/2026/PN Jkt.Utr Penggugat PT SANY PERKASA Tergugat PT MATAHARI LANGIT BIRU MMS Solution Perdata Gugatan PN Jakarta Utara - 󰈈 󰆴&quot;i] >> internal:attr=[title=&quot;Hapus&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>63a81720-49a0-40c1-863d-dbdd665029df</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-delete</value>
+      <webElementGuid>35862a0f-b412-4900-b535-a239042e3f01</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;perkaraTableBody&quot;)/tr[1]/td[@class=&quot;text-center&quot;]/button[@class=&quot;btn btn-icon btn-sm btn-danger btn-hapus-perkara waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-delete&quot;]</value>
+      <webElementGuid>fe2e0ca3-e1b3-4f93-81ee-508a91c8b847</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//tbody[@id='perkaraTableBody']/tr/td[8]/button/i</value>
+      <webElementGuid>c4c7a7cc-dfe4-42c5-be93-ce29b12ae857</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/button/i</value>
+      <webElementGuid>fc5bb3cb-1643-4f3c-ab81-2dc23e008452</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

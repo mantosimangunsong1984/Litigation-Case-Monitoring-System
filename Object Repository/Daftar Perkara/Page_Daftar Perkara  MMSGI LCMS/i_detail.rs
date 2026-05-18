@@ -1,0 +1,66 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<WebElementEntity>
+   <description></description>
+   <name>i_detail</name>
+   <tag></tag>
+   <elementGuidId>0d85f8b1-09f8-40b4-b6ef-969a70bf2ef7</elementGuidId>
+   <selectorCollection>
+      <entry>
+         <key>XPATH</key>
+         <value>//tbody[@id='perkaraTableBody']/tr/td[8]/a/i</value>
+      </entry>
+      <entry>
+         <key>CSS</key>
+         <value>i.mdi.mdi-eye</value>
+      </entry>
+   </selectorCollection>
+   <selectorMethod>XPATH</selectorMethod>
+   <smartLocatorCollection>
+      <entry>
+         <key>SMART_LOCATOR</key>
+         <value>internal:role=row[name=&quot;1 321/Pdt.G/2026/PN Jkt.Utr Penggugat PT SANY PERKASA Tergugat PT MATAHARI LANGIT BIRU MMS Solution Perdata Gugatan PN Jakarta Utara - 󰈈 󰆴&quot;i] >> internal:attr=[title=&quot;Detail&quot;i]</value>
+      </entry>
+   </smartLocatorCollection>
+   <smartLocatorEnabled>false</smartLocatorEnabled>
+   <useRalativeImagePath>true</useRalativeImagePath>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>tag</name>
+      <type>Main</type>
+      <value>i</value>
+      <webElementGuid>0c5b51b1-224d-4ee7-acd6-d5244b1df62f</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>class</name>
+      <type>Main</type>
+      <value>mdi mdi-eye</value>
+      <webElementGuid>a62a08a8-2e40-40cd-bc7d-04db9879ebc0</webElementGuid>
+   </webElementProperties>
+   <webElementProperties>
+      <isSelected>true</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath</name>
+      <type>Main</type>
+      <value>id(&quot;perkaraTableBody&quot;)/tr[1]/td[@class=&quot;text-center&quot;]/a[@class=&quot;btn btn-icon btn-sm btn-info waves-effect waves-light&quot;]/i[@class=&quot;mdi mdi-eye&quot;]</value>
+      <webElementGuid>4f833078-3fe7-4f99-a7cd-7917bd2c5c24</webElementGuid>
+   </webElementProperties>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:idRelative</name>
+      <type>Main</type>
+      <value>//tbody[@id='perkaraTableBody']/tr/td[8]/a/i</value>
+      <webElementGuid>ac5000f7-abfd-4083-98c5-5ece087daa11</webElementGuid>
+   </webElementXpaths>
+   <webElementXpaths>
+      <isSelected>false</isSelected>
+      <matchCondition>equals</matchCondition>
+      <name>xpath:position</name>
+      <type>Main</type>
+      <value>//td[8]/a/i</value>
+      <webElementGuid>6ac6aa19-5586-4cef-a3b1-c1a340241402</webElementGuid>
+   </webElementXpaths>
+</WebElementEntity>

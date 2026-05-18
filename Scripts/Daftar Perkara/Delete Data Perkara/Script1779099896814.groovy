@@ -23,6 +23,12 @@ WebUI.click(findTestObject('Manajemen Perkara/Page_Dashboard Perkara  MMSGI LCMS
 
 WebUI.delay(2)
 
+WebUI.click(findTestObject('Daftar Perkara/Delete Data/Page_Daftar Perkara  MMSGI LCMS/i_delete'))
+
+WebUI.click(findTestObject('Daftar Perkara/Delete Data/Page_Daftar Perkara  MMSGI LCMS/button_Batal'))
+
+WebUI.delay(2)
+
 WebUI.takeFullPageScreenshot()
 
 WebUI.delay(2)

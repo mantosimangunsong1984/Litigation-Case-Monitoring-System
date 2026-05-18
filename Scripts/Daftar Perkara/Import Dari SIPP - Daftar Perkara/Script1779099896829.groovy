@@ -19,31 +19,11 @@ import org.openqa.selenium.Keys as Keys
 
 WebUI.callTestCase(findTestCase('Login/Microsoft/Login Positive - Already Remembered'), [:], FailureHandling.STOP_ON_FAILURE)
 
-WebUI.click(findTestObject('Manajemen Perkara/Page_Dashboard Perkara  MMSGI LCMS/span_Manajemen Perkara'))
+WebUI.click(findTestObject('Daftar Perkara/Page_Dashboard Perkara  MMSGI LCMS/span_Daftar Perkara'))
 
 WebUI.delay(2)
 
-WebUI.setText(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/input_Filter_search'), '320/Pdt.G/2026/PN Jkt.Utr')
-
-not_run: WebUI.selectOptionByLabel(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/select_Pillars'), 
-    'MMS Solution', false)
-
-not_run: WebUI.selectOptionByLabel(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/select_Tipe'), 
-    'Perdata Gugatan', false)
-
-not_run: WebUI.selectOptionByLabel(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/select_Hasil'), 
-    'Berlangsung', false)
-
-not_run: WebUI.selectOptionByLabel(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/select_Pengadilan'), 
-    'PN Jakarta Selatan', false)
-
-WebUI.click(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/button_Cari'))
-
-WebUI.delay(2)
-
-WebUI.takeFullPageScreenshot()
-
-WebUI.click(findTestObject('Manajemen Perkara/Filter Data/Page_Manajemen Perkara  MMSGI LCMS/a_Reset'))
+WebUI.click(findTestObject('Daftar Perkara/Page_Daftar Perkara  MMSGI LCMS/button_Import dari SIPP'))
 
 WebUI.delay(2)
 

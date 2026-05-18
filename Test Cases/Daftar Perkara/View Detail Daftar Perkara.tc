@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>View Page Management Perkara</name>
+   <name>View Detail Daftar Perkara</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>4515cd08-46ba-4beb-8060-266ffa1a3fba</testCaseGuid>
+   <testCaseGuid>ed807d65-fec6-4227-9402-68f559fcde65</testCaseGuid>
 </TestCaseEntity>

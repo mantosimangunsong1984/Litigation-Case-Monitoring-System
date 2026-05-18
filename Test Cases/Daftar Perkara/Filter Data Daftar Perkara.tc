@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <TestCaseEntity>
    <description></description>
-   <name>Import Dari SIPP - Perkara</name>
+   <name>Filter Data Daftar Perkara</name>
    <tag></tag>
    <comment></comment>
    <recordOption>OTHER</recordOption>
-   <testCaseGuid>dcfa913d-74bc-4264-9bbe-3e5d3cea8b0a</testCaseGuid>
+   <testCaseGuid>576d31b6-88fb-4b9b-8174-c4998d23cf9f</testCaseGuid>
 </TestCaseEntity>
